@@ -1,0 +1,53 @@
+{
+ "id": "w302",
+ "repo": "gogonzekku",
+ "repository": "https://github.com/boku-kai/gogonzekku",
+ "title": "五言絶句(東京国立博物館蔵)",
+ "writer": "池大雅",
+ "script": "行書",
+ "era": "江戸中期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinese-style_Quatrain_in_Five-Character_Phrases,_calligraphy_by_Ike_no_Taiga_(1723-1776),_Edo_period,_18th_century,_ink_on_paper_-_Tokyo_National_Museum_-_DSC06091.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Chinese-style_Quatrain_in_Five-Character_Phrases%2C_calligraphy_by_Ike_no_Taiga_%281723-1776%29%2C_Edo_period%2C_18th_century%2C_ink_on_paper_-_Tokyo_National_Museum_-_DSC06091.JPG",
+   "width": 3648,
+   "height": 5472,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Exhibit in the Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-03 00:41:05"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w302",
+   "title": "五言絶句(東京国立博物館蔵) (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinese-style_Quatrain_in_Five-Character_Phrases%2C_calligraphy_by_Ike_no_Taiga_(1723-1776)%2C_Edo_period%2C_18th_century%2C_ink_on_paper_-_Tokyo_National_Museum_-_DSC06091.JPG",
+   "credit": "Wikimedia Commons 「Chinese-style Quatrain in Five-Character Phrases, calligraphy by Ike no Taiga (1723-1776), Edo period, 18th century, ink on paper - Tokyo National Museum - DSC06091.JPG」 Daderot / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w302/images/001.jpg",
+     "thumb": "books/cm-w302/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 3648,
+     "height": 5472,
+     "rect": [
+      1340,
+      140,
+      1000,
+      4880
+     ]
+    }
+   ]
+  }
+ ]
+}
